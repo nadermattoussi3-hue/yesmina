@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Bouquet and a Letter</title>
+<meta name="claude:search" content="A pink romantic gift page. Say yes to see falling rose petals, a blooming bouquet and a sealed letter that opens into a love message.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<div id="ask">
+  <svg id="peng" viewBox="0 0 200 200" role="img" aria-label="A little panda in a gift box"><g fill="#6b5b7b"><circle cx="54" cy="45" r="21"/><circle cx="146" cy="45" r="21"/></g><g fill="#ffc2d1"><circle cx="54" cy="45" r="9"/><circle cx="146" cy="45" r="9"/></g><ellipse cx="100" cy="88" rx="62" ry="54" fill="#fffaf5" stroke="#e7cfd8" stroke-width="2"/><g fill="#6b5b7b"><ellipse cx="74" cy="87" rx="15" ry="18" transform="rotate(35 74 87)"/><ellipse cx="126" cy="87" rx="15" ry="18" transform="rotate(-35 126 87)"/></g><g fill="#2f2438"><circle cx="77" cy="85" r="8"/><circle cx="123" cy="85" r="8"/></g><g fill="#fff"><circle cx="80" cy="82" r="3.2"/><circle cx="126" cy="82" r="3.2"/><circle cx="74" cy="89" r="1.5"/><circle cx="120" cy="89" r="1.5"/></g><g fill="#ff9fb6" opacity=".65"><ellipse cx="59" cy="110" rx="10" ry="6"/><ellipse cx="141" cy="110" rx="10" ry="6"/></g><ellipse cx="100" cy="103" rx="7" ry="5" fill="#4a3350"/><path d="M87 112Q93 120 100 112Q107 120 113 112" fill="none" stroke="#4a3350" stroke-width="2.5" stroke-linecap="round"/><g fill="#cdb4f6"><circle cx="76" cy="38.4" r="5.2"/><circle cx="81.44" cy="42.24" r="5.2"/><circle cx="79.36" cy="48.56" r="5.2"/><circle cx="72.64" cy="48.56" r="5.2"/><circle cx="70.56" cy="42.24" r="5.2"/><circle cx="76" cy="44" r="3.6" fill="#ffe58a"/></g><g fill="#ffafc7"><circle cx="100" cy="29.0" r="6.5"/><circle cx="106.8" cy="33.8" r="6.5"/><circle cx="104.2" cy="41.7" r="6.5"/><circle cx="95.8" cy="41.7" r="6.5"/><circle cx="93.2" cy="33.8" r="6.5"/><circle cx="100" cy="36" r="4.5" fill="#ffe58a"/></g><g fill="#b5d8ff"><circle cx="124" cy="38.4" r="5.2"/><circle cx="129.44" cy="42.24" r="5.2"/><circle cx="127.36" cy="48.56" r="5.2"/><circle cx="120.64" cy="48.56" r="5.2"/><circle cx="118.56" cy="42.24" r="5.2"/><circle cx="124" cy="44" r="3.6" fill="#ffe58a"/></g><rect x="35" y="132" width="130" height="63" rx="6" fill="#ee9db4"/><path d="M90 132h20v63H90z" fill="#fff1d6"/><g fill="#6b5b7b"><ellipse cx="62" cy="133" rx="16" ry="12"/><ellipse cx="138" cy="133" rx="16" ry="12"/></g></svg>
+  <p>Hello, <span class="her"></span></p>
+  <h2>I made you something.<br>Will you open it?</h2>
+  <div class="row"><button id="yes">Yes, please</button><button id="no">Not now</button></div>
+</div>
+
+<main id="home">
+  <header id="me">
+    <canvas class="ascii round" role="button" tabindex="0" aria-label="Red flower that turns into a portrait"></canvas>
+    <h2>Yesmina</h2>
+  </header>
+  <div id="stage">
+    <div id="bq"></div>
+    <button id="env" aria-label="Open your letter">
+      <svg viewBox="0 0 200 150" width="100%">
+        <defs><linearGradient id="e1" x2="0" y2="1"><stop stop-color="#fdeee6"/><stop offset="1" stop-color="#e9b7c3"/></linearGradient></defs>
+        <rect x="4" y="20" width="192" height="126" rx="8" fill="url(#e1)" stroke="#c9a25e" stroke-width="1.5"/>
+        <path d="M6 144L84 82M194 144L116 82" stroke="#c98b9b" fill="none"/>
+        <path id="flap" d="M5 23Q5 20 10 21H190Q196 20 195 23L108 93Q100 99 92 93Z" fill="#f6d3d9" stroke="#c9a25e"/>
+        <g id="seal"><circle cx="100" cy="93" r="20" fill="#9e2f57"/><circle cx="100" cy="93" r="15" fill="none" stroke="#e8bd8a"/><text x="100" y="100" text-anchor="middle" font-size="20" fill="#ffe3c2">♥</text></g>
+      </svg>
+      <span>A letter for you</span>
+    </button>
+  </div>
+  <p id="say" aria-live="polite"></p>
+  <div id="portraits">
+    <h2>And my favorite view</h2>
+    <p>Tap a flower to see the magic</p>
+    <canvas class="ascii" role="button" tabindex="0" aria-label="Jasmine that turns into a portrait"></canvas>
+  </div>
+</main>
+<dialog id="box"><div id="inside"></div><button id="close">Close the box</button></dialog>
+
+<script src="js/script1.js"></script>
+<script src="js/script2.js"></script>
+<script src="js/script3.js"></script>
+<script src="js/script4.js"></script>
+<script src="js/script5.js"></script>
+<script src="js/script6.js"></script>
+</body>
+</html>
